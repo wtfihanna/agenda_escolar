@@ -1,6 +1,6 @@
 # Agenda Escolar
 
-Sistema web responsivo desenvolvido em trio para organização de provas, trabalhos e tarefas escolares, com suporte a lembretes por e-mail simulados.
+Sistema web responsivo desenvolvido individualmente para organização de provas, trabalhos e tarefas escolares, com suporte a lembretes por e-mail simulados.
 
 ## Tecnologias Utilizadas
 - **Front-end:** HTML5, CSS3 (Responsivo a partir de 360px), JavaScript (Fetch API e manipulação do DOM)
