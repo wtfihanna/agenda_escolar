@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Agenda - Agenda Escolar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>Agenda Escolar</h1>
+      <div class="user-bar">
+        <span id="nome-aluno" class="user-name"></span>
+        <button type="button" id="btn-sair" class="btn-logout">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="agenda-grid">
+    <!-- Seção do Formulário (Reutilizado para Nova tarefa e Editar tarefa) -->
+    <section class="card-box" aria-labelledby="titulo-form-tarefa">
+      <h2 id="titulo-form-tarefa">Nova tarefa</h2>
+      <div id="mensagem-agenda" class="mensagem" role="alert"></div>
+
+      <form id="form-tarefa" novalidate>
+        <input type="hidden" id="tarefa-id" value="">
+
+        <div class="form-group">
+          <label for="titulo">Título</label>
+          <input type="text" id="titulo" name="titulo" placeholder="Ex.: Prova de Matemática" required>
+        </div>
+
+        <div class="form-group">
+          <label for="tipo">Tipo</label>
+          <select id="tipo" name="tipo" required>
+            <option value="Prova">Prova</option>
+            <option value="Trabalho">Trabalho</option>
+            <option value="Outra">Outra</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="data_entrega">Data de entrega</label>
+          <input type="date" id="data_entrega" name="data_entrega" required>
+        </div>
+
+        <div class="form-group">
+          <label for="descricao">Descrição (opcional)</label>
+          <textarea id="descricao" name="descricao" rows="3" placeholder="Conteúdo, páginas ou observações"></textarea>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="lembrete" name="lembrete">
+          <label for="lembrete">Quero um lembrete por e-mail</label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="btn-salvar" class="btn-primary">Salvar tarefa</button>
+          <button type="button" id="btn-cancelar-edicao" class="btn-secondary" style="display: none; width: 100%;">Cancelar edição</button>
+        </div>
+      </form>
+
+      <!-- Prévia do Lembrete Simulado (RN06) -->
+      <div id="previa-lembrete" class="previa-lembrete">
+        <p class="previa-titulo">Lembrete solicitado — Prévia do e-mail simulado:</p>
+        <p><strong>Destinatário:</strong> <span id="previa-destinatario"></span></p>
+        <p><strong>Assunto / Tarefa:</strong> <span id="previa-tarefa"></span></p>
+        <p><strong>Data de entrega:</strong> <span id="previa-data"></span></p>
+      </div>
+    </section>
+
+    <!-- Seção da Lista de Tarefas -->
+    <section aria-labelledby="titulo-lista-tarefas">
+      <h2 id="titulo-lista-tarefas">Minhas tarefas</h2>
+      <div id="lista-tarefas" class="lista-tarefas"></div>
+    </section>
+  </main>
+
+  <script src="/js/agenda.js"></script>
+</body>
+</html>

@@ -1,0 +1,352 @@
+:root {
+  --azul-escuro: #16324F;
+  --azul: #2557A7;
+  --cinza-claro: #F3F6FA;
+  --branco: #FFFFFF;
+  --cinza-escuro: #243447;
+  --verde-escuro: #17603A;
+  --vermelho-escuro: #A32626;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background-color: var(--cinza-claro);
+  color: var(--cinza-escuro);
+  line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  padding: 16px 20px;
+}
+
+.header-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+header h1 {
+  font-size: 24px;
+  color: var(--branco);
+}
+
+.user-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-name {
+  font-size: 16px;
+  color: var(--branco);
+}
+
+/* Tipografia exigida */
+h2 {
+  font-size: 24px;
+  color: var(--azul-escuro);
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 18px;
+  color: var(--azul-escuro);
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Telas de Login e Cadastro */
+.auth-wrapper {
+  max-width: 440px;
+  margin: 32px auto;
+}
+
+.card-box {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(22, 50, 79, 0.08);
+}
+
+/* Formulários */
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: var(--cinza-escuro);
+  font-size: 16px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--cinza-escuro);
+  background-color: var(--branco);
+  border: 1px solid #C5D1DE;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--azul);
+  border-color: var(--azul);
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--azul);
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  margin-bottom: 0;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+/* Botões e Links */
+button,
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary {
+  width: 100%;
+  background-color: var(--azul);
+  color: var(--branco);
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+}
+
+.btn-secondary {
+  background-color: #E2E8F0;
+  color: var(--cinza-escuro);
+}
+
+.btn-logout {
+  background-color: var(--branco);
+  color: var(--azul-escuro);
+  padding: 8px 14px;
+  min-height: 40px;
+}
+
+.btn-edit {
+  background-color: var(--azul);
+  color: var(--branco);
+  flex: 1;
+}
+
+.btn-delete {
+  background-color: var(--vermelho-escuro);
+  color: var(--branco);
+  flex: 1;
+}
+
+.auth-link {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: var(--azul);
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+/* Mensagens de feedback */
+.mensagem {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  display: none;
+}
+
+.mensagem.erro {
+  display: block;
+  background-color: #FDECEC;
+  color: var(--vermelho-escuro);
+  border: 1px solid var(--vermelho-escuro);
+}
+
+.mensagem.sucesso {
+  display: block;
+  background-color: #E8F5EE;
+  color: var(--verde-escuro);
+  border: 1px solid var(--verde-escuro);
+}
+
+/* Prévia de Lembrete (RN06) */
+.previa-lembrete {
+  background-color: #E8F5EE;
+  border: 1px solid var(--verde-escuro);
+  border-radius: 6px;
+  padding: 14px;
+  margin-top: 14px;
+  color: var(--cinza-escuro);
+  display: none;
+}
+
+.previa-lembrete.ativo {
+  display: block;
+}
+
+.previa-titulo {
+  color: var(--verde-escuro);
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Layout da Agenda (Computador: duas colunas; Celular: empilhado) */
+.agenda-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Lista e Cartões de Tarefas */
+.lista-tarefas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tarefa-card {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(22, 50, 79, 0.08);
+  border-left: 5px solid var(--azul);
+  word-wrap: break-word;
+}
+
+.tarefa-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.badge-tipo {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.tarefa-data {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.tarefa-descricao {
+  margin-bottom: 10px;
+}
+
+.status-lembrete {
+  color: var(--verde-escuro);
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.card-acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.estado-vazio {
+  background-color: var(--branco);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Responsividade para Celular (testado a 360px) */
+@media (max-width: 768px) {
+  .agenda-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    padding: 14px 12px;
+  }
+
+  main {
+    padding: 0 12px;
+    margin: 16px auto;
+  }
+
+  .card-acoes {
+    flex-direction: column;
+  }
+
+  .card-acoes button {
+    width: 100%;
+  }
+}
